@@ -27,7 +27,7 @@ STEP 9: Select “add simple PDU” from tool bar and place it in source and des
 
 # NETWORK DIAGRAM
 
-<img width="1600" height="1131" alt="WhatsApp Image 2026-12-09 at 10 49 31 AM" src="https://github.com/user-attachments/assets/9f729f68-8630-48dc-a971-173fb566c171" />
+<img width="1492" height="1054" alt="8c219461-99da-4956-907a-1a6b40c6aebe" src="https://github.com/user-attachments/assets/177e3afd-37ee-4833-b30b-147a319de3b8" />
 
 
 
@@ -70,7 +70,7 @@ STEP 9: Select “add simple PDU” from tool bar and place it in source and des
 
 # NETWORK DIAGRAM
 
-<img width="1600" height="1130" alt="WhatsApp Image 2026-12-09 at 10 49 30 AM" src="https://github.com/user-attachments/assets/8236fcfe-fb45-4088-b92e-e90676184d67" />
+<img width="1600" height="1035" alt="466107f3-4e20-450d-bd16-41933d79637f" src="https://github.com/user-attachments/assets/5e118177-a564-407c-9f77-ed2678c6bc28" />
 
 
 
@@ -112,7 +112,7 @@ STEP 9: Select “add simple PDU” from tool bar and place it in source and des
 
 
 # NETWORK DIAGRAM
-<img width="1600" height="1600" alt="WhatsApp Image 2026-12-09 at 10 49 30 AM (2)" src="https://github.com/user-attachments/assets/58a1a0a0-9819-4f41-bb36-3231f66eb555" />
+<img width="1600" height="999" alt="9989c31f-b765-4bc3-afde-936d1d525343" src="https://github.com/user-attachments/assets/0e739928-0cc7-4d58-934c-965867c5d511" />
 
 
 
@@ -157,7 +157,7 @@ STEP 9: Select “add simple PDU” from tool bar and place it in source and des
 
 # NETWORK DIAGRAM
 
-<img width="1600" height="1600" alt="WhatsApp Image 2026-12-09 at 10 55 09 AM" src="https://github.com/user-attachments/assets/2cb89c67-ef9b-45b5-a008-ec8ab5ff04ec" />
+<img width="1742" height="903" alt="56f362ea-13fb-499f-98dd-385c40b5701c" src="https://github.com/user-attachments/assets/19c72c5f-799c-4ee2-9faa-03202fa22aae" />
 
 
 
